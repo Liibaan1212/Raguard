@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ragtrust"
+version = "0.1.0"
+description = "Offline trust scoring for RAG pipelines: flag ungrounded answers and irrelevant retrieval."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+ragtrust = "ragtrust.cli:main"
+
+[tool.setuptools]
+packages = ["ragtrust"]
